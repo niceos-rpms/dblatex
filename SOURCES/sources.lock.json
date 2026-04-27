@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "patches": 6,
+    "sources": 2,
+    "total": 8
+  },
+  "items": [
+    {
+      "dst_name": "dblatex3-0.3.12.tar.bz2",
+      "gost12": "6f893ed87f56a7e75b336718f310b017d6e27bd62c5eadd38252735090b33c32",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "dblatex3-0.3.12.tar.bz2",
+      "remote_url": "https://downloads.sourceforge.net/dblatex/dblatex3-0.3.12.tar.bz2",
+      "sha256": "16e82786272ed1806a079d37914d7ba7a594db792dc4cc34c1c3737dbd4da079",
+      "size": 1693272,
+      "token": "https://downloads.sourceforge.net/dblatex/dblatex3-0.3.12.tar.bz2",
+      "wanted": "dblatex3-0.3.12.tar.bz2"
+    },
+    {
+      "dst_name": "COPYING-docbook-xsl",
+      "gost12": "6052c994cff2faf3b4be64972d214dc1008384b4dc6bf22701c52e0105c62c35",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "COPYING-docbook-xsl",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/COPYING-docbook-xsl",
+      "sha256": "02bd25d1c040fa07a60806921746ff4c8014ba564cbb09b3e67cc86cb8d0936f",
+      "size": 1960,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/COPYING-docbook-xsl",
+      "wanted": "COPYING-docbook-xsl"
+    },
+    {
+      "dst_name": "dblatex-0.3.11-disable-debian.patch",
+      "gost12": "ba21a717438abeac344506959652c8260bed3cdb99e86d5f92614252c598da7b",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.11-disable-debian.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-disable-debian.patch",
+      "sha256": "d45a3436d834907263c66972e5b3046e26a52ed7f2e46720ba6969118ab36b75",
+      "size": 1449,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-disable-debian.patch",
+      "wanted": "dblatex-0.3.11-disable-debian.patch"
+    },
+    {
+      "dst_name": "dblatex-0.3.11-which-shutil.patch",
+      "gost12": "71abb86301f7289d64c6589846ec8e6810a443384119d74199ea6bb76962bef5",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.11-which-shutil.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-which-shutil.patch",
+      "sha256": "5abce23cbca563d1c72cb960f5c8649ab65cd4d54bb364c96f5109eb41e8a3a6",
+      "size": 1259,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-which-shutil.patch",
+      "wanted": "dblatex-0.3.11-which-shutil.patch"
+    },
+    {
+      "dst_name": "dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+      "gost12": "987c4651804b741bf88462c7fd3c776fd90519e5f34b5a5caa0cfd876f69e4b5",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+      "sha256": "3c65b49c8652185454036fa78d20362207d6d492c5cd7e4b9bb7b6802eaac81c",
+      "size": 1309,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+      "wanted": "dblatex-0.3.11-replace-inkscape-by-rsvg.patch"
+    },
+    {
+      "dst_name": "dblatex-0.3.12-replace-imp-by-importlib.patch",
+      "gost12": "4f7d9d74f2b7a033148d03d671abeff486a0cac985630208fb16c3f7c28b184b",
+      "index": 3,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.12-replace-imp-by-importlib.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-replace-imp-by-importlib.patch",
+      "sha256": "79ea2874990291b961d6005bcfb888377ba624b16ddcb4accd016ed89a384fdc",
+      "size": 3883,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-replace-imp-by-importlib.patch",
+      "wanted": "dblatex-0.3.12-replace-imp-by-importlib.patch"
+    },
+    {
+      "dst_name": "dblatex-0.3.12-adjust-submodule-imports.patch",
+      "gost12": "dc4fa5d540b3c4be953528181293a56b294b8f076994a637f91672da63a311d2",
+      "index": 4,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.12-adjust-submodule-imports.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-adjust-submodule-imports.patch",
+      "sha256": "ba93a9528bcebd2190463636d16f7f9e0eeb086bdd0edcd55645bea836362d51",
+      "size": 1995,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-adjust-submodule-imports.patch",
+      "wanted": "dblatex-0.3.12-adjust-submodule-imports.patch"
+    },
+    {
+      "dst_name": "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+      "gost12": "f513b85c1902518beff53d769d4cf0619b3449f8db5e3a32fab43c92e94ff21b",
+      "index": 5,
+      "kind": "Patch",
+      "pool_path": "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+      "sha256": "2bd1c845772d9014a7941a78c1b5ea084cfcdf526d682fe575c1901ed3149345",
+      "size": 1580,
+      "token": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+      "wanted": "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "dblatex",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.3.12-1",
+    "name": "dblatex",
+    "release": "1",
+    "version": "0.3.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "dblatex.spec",
+    "gost12": "fd5e71aaf1b507df436b02f5aa278f7abbdafff4f030d3d948f0f6458470df7e",
+    "preprocessed_sha256": "bd6a45c12738bca96fe2dc86c066049e887ecfa09d98592acba97d7c38634800",
+    "sha256": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251"
+  }
+}

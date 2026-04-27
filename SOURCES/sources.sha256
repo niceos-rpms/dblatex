@@ -1,0 +1,8 @@
+02bd25d1c040fa07a60806921746ff4c8014ba564cbb09b3e67cc86cb8d0936f  COPYING-docbook-xsl
+d45a3436d834907263c66972e5b3046e26a52ed7f2e46720ba6969118ab36b75  dblatex-0.3.11-disable-debian.patch
+3c65b49c8652185454036fa78d20362207d6d492c5cd7e4b9bb7b6802eaac81c  dblatex-0.3.11-replace-inkscape-by-rsvg.patch
+5abce23cbca563d1c72cb960f5c8649ab65cd4d54bb364c96f5109eb41e8a3a6  dblatex-0.3.11-which-shutil.patch
+ba93a9528bcebd2190463636d16f7f9e0eeb086bdd0edcd55645bea836362d51  dblatex-0.3.12-adjust-submodule-imports.patch
+2bd1c845772d9014a7941a78c1b5ea084cfcdf526d682fe575c1901ed3149345  dblatex-0.3.12-remove-shebangs-from-non-scripts.patch
+79ea2874990291b961d6005bcfb888377ba624b16ddcb4accd016ed89a384fdc  dblatex-0.3.12-replace-imp-by-importlib.patch
+16e82786272ed1806a079d37914d7ba7a594db792dc4cc34c1c3737dbd4da079  dblatex3-0.3.12.tar.bz2

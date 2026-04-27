@@ -1,0 +1,70 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "dblatex",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.3.12-1",
+        "old": "0.3.12-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "dblatex",
+        "old": "dblatex"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.3.12",
+        "old": "0.3.12"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 8,
+      "old_total": 8,
+      "removed": [],
+      "unchanged": [
+        "COPYING-docbook-xsl",
+        "dblatex-0.3.11-disable-debian.patch",
+        "dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+        "dblatex-0.3.11-which-shutil.patch",
+        "dblatex-0.3.12-adjust-submodule-imports.patch",
+        "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+        "dblatex-0.3.12-replace-imp-by-importlib.patch",
+        "dblatex3-0.3.12.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251",
+      "exists_in_core": true,
+      "new_sha256": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251",
+      "old_lock_sha256": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251"
+    },
+    "spec_file": "dblatex.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "dblatex",
+  "run_id": "20260427T175349Z"
+}

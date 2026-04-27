@@ -1,0 +1,314 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://dblatex.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND GPL-2.0-only AND LPPL-1.3a AND LicenseRef-DMIT AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "dblatex",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dblatex"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "81b1b371132c7d07d7381e336c4c231c2a8400fef76c6937436da7c244d784ab"
+        }
+      ],
+      "purl": "pkg:rpm/dblatex@0.3.12-1",
+      "type": "library",
+      "version": "0.3.12-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "16e82786272ed1806a079d37914d7ba7a594db792dc4cc34c1c3737dbd4da079"
+        }
+      ],
+      "name": "dblatex3-0.3.12.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/dblatex/dblatex3-0.3.12.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex3-0.3.12.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "02bd25d1c040fa07a60806921746ff4c8014ba564cbb09b3e67cc86cb8d0936f"
+        }
+      ],
+      "name": "COPYING-docbook-xsl",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/COPYING-docbook-xsl"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "COPYING-docbook-xsl"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d45a3436d834907263c66972e5b3046e26a52ed7f2e46720ba6969118ab36b75"
+        }
+      ],
+      "name": "dblatex-0.3.11-disable-debian.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-disable-debian.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.11-disable-debian.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5abce23cbca563d1c72cb960f5c8649ab65cd4d54bb364c96f5109eb41e8a3a6"
+        }
+      ],
+      "name": "dblatex-0.3.11-which-shutil.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-which-shutil.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.11-which-shutil.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3c65b49c8652185454036fa78d20362207d6d492c5cd7e4b9bb7b6802eaac81c"
+        }
+      ],
+      "name": "dblatex-0.3.11-replace-inkscape-by-rsvg.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.11-replace-inkscape-by-rsvg.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.11-replace-inkscape-by-rsvg.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "79ea2874990291b961d6005bcfb888377ba624b16ddcb4accd016ed89a384fdc"
+        }
+      ],
+      "name": "dblatex-0.3.12-replace-imp-by-importlib.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-replace-imp-by-importlib.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.12-replace-imp-by-importlib.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ba93a9528bcebd2190463636d16f7f9e0eeb086bdd0edcd55645bea836362d51"
+        }
+      ],
+      "name": "dblatex-0.3.12-adjust-submodule-imports.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-adjust-submodule-imports.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.12-adjust-submodule-imports.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2bd1c845772d9014a7941a78c1b5ea084cfcdf526d682fe575c1901ed3149345"
+        }
+      ],
+      "name": "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dblatex/raw/rawhide/f/dblatex-0.3.12-remove-shebangs-from-non-scripts.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dblatex-0.3.12-remove-shebangs-from-non-scripts.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://dblatex.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND GPL-2.0-only AND LPPL-1.3a AND LicenseRef-DMIT AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "dblatex",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dblatex"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a6c1634a8f2f4e4ed7efc8d77f3ffbcc59f6db7a1c8f746716333bd86976e251"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "81b1b371132c7d07d7381e336c4c231c2a8400fef76c6937436da7c244d784ab"
+        }
+      ],
+      "purl": "pkg:rpm/dblatex@0.3.12-1",
+      "type": "library",
+      "version": "0.3.12-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
